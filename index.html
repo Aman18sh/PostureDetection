@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Posture Detection | PostNet</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #83a4d4, #b6fbff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #222;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    .camera-frame {
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 4px solid white;
+      border-radius: 20px;
+      padding: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+      margin: 20px 0;
+    }
+
+    canvas {
+      display: block;
+      max-width: 90vw;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    #postureStatus {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #333;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.95em;
+      color: #222;
+    }
+  </style>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.min.js"></script>
+  <script src="https://unpkg.com/ml5@0.6.0/dist/ml5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.2/addons/p5.sound.min.js"></script>
+
+  <script src="sketch.js" defer></script>
+</head>
+<body>
+
+  <h1>Posture Detection</h1>
+
+  <div class="camera-frame">
+    <!-- p5.js will insert canvas here -->
+  </div>
+
+  <p id="postureStatus">Loading posture model...</p>
+
+  <footer>Made with ❤️ by Aman Sharma</footer>
+
+</body>
+</html>
